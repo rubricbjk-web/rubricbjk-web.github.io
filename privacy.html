@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · 유리 깨기 (Glass Break) — Lynk Games</title>
+<meta name="description" content="유리 깨기 (Glass Break) 개인정보처리방침 — 한국어 및 English / Privacy Policy for Glass Break by Lynk Games">
+<style>
+  :root{
+    --bg:#f3f5fb;
+    --card:#ffffff;
+    --text:#1b2233;
+    --muted:#5c667c;
+    --line:#e2e7f1;
+    --accent:#2f54cc;
+    --accent-soft:#eef2ff;
+    --hero-1:#1d2a5e;
+    --hero-2:#3552b8;
+    --en:#3c4760;
+    --code-bg:#eef1f8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1220;
+      --card:#161c2e;
+      --text:#e7ebf5;
+      --muted:#9aa5bd;
+      --line:#293249;
+      --accent:#8ea8ff;
+      --accent-soft:#1e2947;
+      --hero-1:#0f1733;
+      --hero-2:#22377e;
+      --en:#c3cce0;
+      --code-bg:#1f2740;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    -webkit-text-size-adjust:100%;
+    word-break:keep-all;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header.hero{
+    background:linear-gradient(135deg,var(--hero-1),var(--hero-2));
+    color:#fff;
+    padding:44px 0 38px;
+  }
+  .brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.02em;font-size:.92rem;
+    background:rgba(255,255,255,.14);padding:5px 12px;border-radius:999px}
+  .brand i{width:8px;height:8px;border-radius:50%;background:#9fc0ff;display:inline-block}
+  header.hero h1{margin:16px 0 4px;font-size:clamp(1.7rem,4.5vw,2.3rem);line-height:1.25;font-weight:800}
+  header.hero h1 small{display:block;font-size:.55em;font-weight:600;opacity:.85;margin-top:4px;letter-spacing:.01em}
+  header.hero .app{margin:14px 0 0;font-size:1.05rem;font-weight:600}
+  header.hero .app span{opacity:.8;font-weight:400}
+  header.hero .meta{margin:4px 0 0;font-size:.9rem;opacity:.85}
+  main{padding:26px 0 12px}
+  .quote{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;margin:0 0 22px;box-shadow:0 1px 2px rgba(20,30,70,.04);
+  }
+  .quote p{margin:0;color:var(--muted);font-size:.95rem}
+  .quote p+p{margin-top:6px}
+  nav.toc{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:16px 20px;margin:0 0 22px;box-shadow:0 1px 2px rgba(20,30,70,.04);
+  }
+  nav.toc strong{display:block;font-size:.86rem;color:var(--muted);margin-bottom:8px;letter-spacing:.02em}
+  nav.toc ol{margin:0;padding-left:1.25rem;columns:2;column-gap:28px;font-size:.93rem}
+  nav.toc li{break-inside:avoid;margin:2px 0}
+  @media (max-width:620px){nav.toc ol{columns:1}}
+  section.card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:24px 24px 20px;margin:0 0 18px;box-shadow:0 1px 2px rgba(20,30,70,.04);
+  }
+  @media (max-width:620px){section.card{padding:20px 16px 16px}}
+  h2{
+    display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+    font-size:1.18rem;line-height:1.4;margin:0 0 12px;font-weight:800;letter-spacing:-.01em;
+  }
+  h2 .num{
+    font-size:.78rem;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    padding:2px 8px;border-radius:6px;letter-spacing:.03em;
+  }
+  h2 .en-title{font-size:.86em;font-weight:600;color:var(--muted)}
+  .lang-label{
+    display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;
+    color:var(--accent);background:var(--accent-soft);
+    padding:2px 8px;border-radius:999px;margin:4px 0 8px;
+  }
+  .lang-block + .lang-block{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+  .lang-block.en{color:var(--en)}
+  .lang-block.en .lang-label{color:var(--muted);background:var(--code-bg)}
+  .lang-block p{margin:0 0 10px}
+  .lang-block p:last-child,.lang-block ul:last-child,.lang-block ol:last-child{margin-bottom:0}
+  .lang-block ul,.lang-block ol{margin:0 0 10px;padding-left:1.35rem}
+  .lang-block li{margin:4px 0}
+  .lang-block li>ul{margin-top:4px}
+  code{background:var(--code-bg);padding:1px 6px;border-radius:5px;font-size:.9em;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 12px}
+  table.svc{width:100%;border-collapse:collapse;font-size:.92rem;min-width:560px}
+  table.svc th,table.svc td{border:1px solid var(--line);padding:9px 11px;vertical-align:top;text-align:left}
+  table.svc th{background:var(--accent-soft);font-weight:700;white-space:nowrap}
+  table.svc td:first-child{font-weight:700;white-space:nowrap}
+  @media (max-width:640px){
+    .table-wrap{overflow:visible}
+    table.svc{min-width:0;border-collapse:separate;border-spacing:0}
+    table.svc thead{display:none}
+    table.svc,table.svc tbody,table.svc tr,table.svc td{display:block;width:100%}
+    table.svc tr{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:6px 12px}
+    table.svc td{border:none;padding:5px 0;white-space:normal}
+    table.svc td:first-child{white-space:normal}
+    table.svc td[data-label]::before{
+      content:attr(data-label);display:block;font-size:.74rem;font-weight:700;
+      color:var(--muted);letter-spacing:.02em;margin-bottom:1px;
+    }
+  }
+  .contact-box{
+    background:var(--accent-soft);border-radius:10px;padding:12px 14px;margin-top:6px;
+  }
+  .contact-box p{margin:0 0 4px}
+  .contact-box p:last-child{margin-bottom:0}
+  footer{
+    padding:22px 0 36px;color:var(--muted);font-size:.88rem;text-align:center;line-height:1.9;
+  }
+  footer a{margin:0 6px}
+  @media print{
+    body{background:#fff}
+    header.hero{background:#1d2a5e !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    section.card,.quote,nav.toc{box-shadow:none;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><i></i>Lynk Games</div>
+    <h1>개인정보처리방침<small>Privacy Policy</small></h1>
+    <p class="app">유리 깨기 <span>(Glass Break)</span></p>
+    <p class="meta">시행일 Effective date · 2026년 12월 19일 (December 19, 2026)</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="quote">
+    <p><strong>유리 깨기 (Glass Break)</strong> · 패키지 <code>com.glasslight.glassbreak</code> · 개발자 Lynk Games (김병진)</p>
+    <p>본 페이지는 한국어와 English로 함께 제공됩니다. This page is provided in both Korean and English.</p>
+  </div>
+
+  <nav class="toc" aria-label="목차">
+    <strong>목차 · Contents</strong>
+    <ol>
+      <li><a href="#overview">개요 · Overview</a></li>
+      <li><a href="#collect">수집·이용하는 정보 및 제3자 서비스 · Information Collected &amp; Third-Party Services</a></li>
+      <li><a href="#retention">보유 및 이용 기간 · Retention Period</a></li>
+      <li><a href="#rights">이용자의 권리 · Your Rights</a></li>
+      <li><a href="#children">아동의 개인정보 보호 · Children's Privacy</a></li>
+      <li><a href="#thirdparty">제3자 서비스 및 국외 처리 · Third-Party Services &amp; International Processing</a></li>
+      <li><a href="#changes">방침의 변경 · Changes</a></li>
+      <li><a href="#contact">문의처 · Contact</a></li>
+    </ol>
+  </nav>
+
+  <!-- 01 -->
+  <section class="card" id="overview">
+    <h2><span class="num">01</span> 개요 <span class="en-title">Overview</span></h2>
+
+    <div class="lang-block">
+      <span class="lang-label">한국어</span>
+      <p>Lynk Games(이하 "개발자")는 모바일 게임 「유리 깨기」(Glass Break, 이하 "앱")를 운영하며, 이용자의 개인정보를 소중히 다룹니다. 본 개인정보처리방침은 앱이 수집·이용하는 정보의 항목과 목적, 제3자 서비스, 정보의 보유 기간, 이용자의 권리 및 문의 방법을 안내합니다.</p>
+      <p>앱을 이용하시면 본 방침의 내용을 확인하고 동의하신 것으로 간주됩니다.</p>
+    </div>
+
+    <div class="lang-block en" lang="en">
+      <span class="lang-label">English</span>
+      <p>Lynk Games ("we", "us", or "the developer") operates the mobile game &ldquo;Glass Break&rdquo; (Korean: 유리 깨기, package name: <code>com.glasslight.glassbreak</code>) ("the App"). This Privacy Policy explains what information the App collects and uses, for what purposes, which third-party services it relies on, how long information is retained, and what rights you have and how to contact us.</p>
+      <p>By using the App, you are deemed to have read and agreed to this Privacy Policy.</p>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section class="card" id="collect">
+    <h2><span class="num">02</span> 수집·이용하는 정보 및 제3자 서비스 <span class="en-title">Information Collected &amp; Third-Party Services</span></h2>
+
+    <div class="lang-block">
+      <span class="lang-label">한국어</span>
+      <p>「유리 깨기」는 이용자의 이름, 이메일 주소, 전화번호, 주소, 연락처 등 이용자를 직접 식별할 수 있는 정보를 입력받지 않으며, 개발자가 이를 직접 수집하지 않습니다. 다만 앱에 포함된 아래의 제3자 서비스(Google 제공)가 광고 제공, 앱 안정성 분석, 인앱 구매 처리를 위해 일부 정보를 자동으로 수집·이용할 수 있습니다.</p>
+
+      <div class="table-wrap">
+        <table class="svc">
+          <thead>
+            <tr><th>서비스</th><th>이용 목적</th><th>수집·이용될 수 있는 정보</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="서비스">Google AdMob</td>
+              <td data-label="이용 목적">맞춤형 및 비맞춤형 광고 제공, 광고 성과 측정</td>
+              <td data-label="수집·이용될 수 있는 정보">광고 ID(Android Advertising ID), 기기 정보(기기 모델, OS 버전, 언어·국가 설정, 네트워크 유형), IP 주소를 바탕으로 한 대략적인 위치 정보, 광고 노출·클릭 등 광고 상호작용 정보</td>
+            </tr>
+            <tr>
+              <td data-label="서비스">Google Firebase<br>(Crashlytics · Analytics)</td>
+              <td data-label="이용 목적">앱 안정성 확인, 비정상 종료·오류 분석, 서비스 개선</td>
+              <td data-label="수집·이용될 수 있는 정보">기기 정보(기기 모델, OS 버전, 앱 버전, 언어), 앱 이용 기록 및 이벤트 로그, 오류·비정상 종료 보고서, 익명의 앱 인스턴스 ID</td>
+            </tr>
+            <tr>
+              <td data-label="서비스">Google Play 결제<br>(Google Play Billing)</td>
+              <td data-label="이용 목적">인앱 상품 결제 및 구매 처리</td>
+              <td data-label="수집·이용될 수 있는 정보">결제 수단 정보(카드 정보 등)는 Google Play가 직접 처리·보관하며 개발자는 수집·보관하지 않습니다. 개발자는 구매 확인을 위한 상품 ID, 주문 번호, 구매 일시 등의 거래 정보만 확인할 수 있습니다.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>Google AdMob</strong>: 맞춤형 광고 제공을 위해 광고 ID가 사용될 수 있습니다. 이용자는 기기 설정에서 광고 ID를 재설정·삭제하거나 맞춤형 광고를 거부할 수 있습니다(<a href="#rights">4항</a> 참고). Google이 파트너 사이트에 제공하는 데이터 처리 방식은 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>에서 확인할 수 있습니다.</li>
+        <li><strong>Google Firebase</strong>: 앱 안정성 및 품질 개선 목적으로만 사용되며, 개발자는 해당 정보로 이용자를 직접 식별하지 않습니다.</li>
+        <li><strong>Google Play 결제</strong>: 인앱 상품 구매 시 결제는 Google Play가 처리하며, 결제 수단 정보는 Google이 직접 처리하고 개발자는 보관하지 않습니다. 결제 관련 정보 처리는 Google의 개인정보처리방침과 Google Play 서비스 약관을 따릅니다.</li>
+      </ul>
+    </div>
+
+    <div class="lang-block en" lang="en">
+      <span class="lang-label">English</span>
+      <p>&ldquo;Glass Break&rdquo; does not ask you to enter, and the developer does not directly collect, information that identifies you personally, such as your name, email address, phone number, address, or contacts. However, the following third-party services provided by Google and included in the App may automatically collect and use certain information to serve ads, analyze app stability, and process in-app purchases.</p>
+
+      <div class="table-wrap">
+        <table class="svc">
+          <thead>
+            <tr><th>Service</th><th>Purpose</th><th>Information that may be collected and used</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Service">Google AdMob</td>
+              <td data-label="Purpose">Serving personalized and non-personalized ads; measuring ad performance</td>
+              <td data-label="Information">Advertising ID (Android Advertising ID), device information (device model, OS version, language/country settings, network type), approximate location based on IP address, and ad interaction data such as ad impressions and clicks</td>
+            </tr>
+            <tr>
+              <td data-label="Service">Google Firebase<br>(Crashlytics · Analytics)</td>
+              <td data-label="Purpose">Monitoring app stability, analyzing crashes and errors, improving the service</td>
+              <td data-label="Information">Device information (device model, OS version, app version, language), app usage records and event logs, error and crash reports, anonymous app instance ID</td>
+            </tr>
+            <tr>
+              <td data-label="Service">Google Play Billing</td>
+              <td data-label="Purpose">Processing in-app purchases</td>
+              <td data-label="Information">Payment method information (e.g., card details) is processed and stored directly by Google Play; the developer does not collect or store it. The developer can only see transaction details such as product ID, order number, and purchase date to confirm purchases.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>Google AdMob</strong>: The advertising ID may be used to serve personalized ads. You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (see <a href="#rights">Section 4</a>). You can learn how Google processes data from partner sites at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</li>
+        <li><strong>Google Firebase</strong>: Used solely to monitor app stability and improve quality. The developer does not use this information to identify you personally.</li>
+        <li><strong>Google Play Billing</strong>: When you buy an in-app item, payment is processed by Google Play. Payment method information is processed directly by Google and is not stored by the developer. Processing of payment-related information is governed by Google&rsquo;s Privacy Policy and the Google Play Terms of Service.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="card" id="retention">
+    <h2><span class="num">03</span> 보유 및 이용 기간 <span class="en-title">Retention Period</span></h2>
+
+    <div class="lang-block">
+      <span class="lang-label">한국어</span>
+      <ul>
+        <li><strong>개발자가 직접 수집·보관하는 개인정보</strong>: 없습니다.</li>
+        <li><strong>제3자 서비스가 수집한 정보</strong>: 각 서비스의 이용 목적을 달성할 때까지 또는 Google의 개인정보처리방침 및 각 서비스 정책에서 정한 기간 동안 보관되며, 개발자는 해당 정보를 별도로 저장하거나 보관하지 않습니다.</li>
+        <li><strong>기기에 저장되는 정보</strong>: 게임 진행 상황, 설정 등 앱 데이터는 이용자의 기기에만 저장되며, 앱을 삭제하면 함께 삭제됩니다.</li>
+        <li><strong>광고 ID</strong>: 이용자가 기기 설정에서 언제든지 재설정하거나 삭제할 수 있습니다.</li>
+      </ul>
+    </div>
+
+    <div class="lang-block en" lang="en">
+      <span class="lang-label">English</span>
+      <ul>
+        <li><strong>Personal information collected or stored directly by the developer</strong>: None.</li>
+        <li><strong>Information collected by third-party services</strong>: Retained until the purpose of each service is fulfilled or for the period set out in Google&rsquo;s Privacy Policy and each service&rsquo;s own policy. The developer does not separately store or retain this information.</li>
+        <li><strong>Information stored on your device</strong>: App data such as game progress and settings is stored only on your device and is deleted when you uninstall the App.</li>
+        <li><strong>Advertising ID</strong>: You can reset or delete it at any time in your device settings.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section class="card" id="rights">
+    <h2><span class="num">04</span> 이용자의 권리 및 행사 방법 <span class="en-title">Your Rights and Choices</span></h2>
+
+    <div class="lang-block">
+      <span class="lang-label">한국어</span>
+      <p>이용자는 다음과 같은 방법으로 개인정보에 관한 권리를 행사할 수 있습니다.</p>
+      <ol>
+        <li><strong>광고 ID 재설정 및 맞춤형 광고 거부</strong>
+          <ul>
+            <li>Android 기기: <em>설정 → Google → 모든 서비스(또는 개인정보 보호) → 광고 → &lsquo;광고 ID 삭제&rsquo; 또는 &lsquo;광고 맞춤설정 선택 해제&rsquo;</em></li>
+            <li>메뉴 경로는 기기 제조사와 Android 버전에 따라 다를 수 있습니다.</li>
+            <li><a href="https://adssettings.google.com" target="_blank" rel="noopener">Google 광고 설정(adssettings.google.com)</a>에서도 맞춤형 광고를 관리할 수 있습니다.</li>
+            <li>맞춤형 광고를 거부하더라도 앱에는 광고가 계속 표시될 수 있으며, 이 경우 맞춤형이 아닌 일반 광고가 제공됩니다.</li>
+          </ul>
+        </li>
+        <li><strong>앱 데이터 삭제</strong>: 앱을 기기에서 삭제하면 기기에 저장된 게임 데이터와 설정이 함께 삭제됩니다.</li>
+        <li><strong>열람·정정·삭제·처리 정지 요청</strong>: 개인정보의 열람, 정정, 삭제, 처리 정지를 원하시면 <a href="#contact">문의처</a>로 연락해 주세요. 개발자는 관련 법령에 따라 지체 없이 조치합니다.</li>
+        <li><strong>거주 지역에 따른 권리</strong>
+          <ul>
+            <li>유럽연합(EU)·유럽경제지역(EEA) 등 GDPR이 적용되는 지역: 개인정보 열람권, 정정권, 삭제권, 처리 제한권, 처리 반대권, 데이터 이동권 및 감독기관에 민원을 제기할 권리가 있습니다.</li>
+            <li>미국 캘리포니아주(CCPA/CPRA): 수집·이용되는 개인정보의 확인, 삭제 요청, 판매 또는 공유 거부 등의 권리가 있습니다. 개발자는 이용자의 개인정보를 판매하지 않습니다.</li>
+          </ul>
+        </li>
+      </ol>
+      <p>개발자는 문의를 받은 날로부터 합리적인 기간(통상 영업일 기준 7일) 이내에 회신하도록 노력합니다.</p>
+    </div>
+
+    <div class="lang-block en" lang="en">
+      <span class="lang-label">English</span>
+      <p>You may exercise your rights regarding your personal information as follows.</p>
+      <ol>
+        <li><strong>Reset your advertising ID and opt out of personalized ads</strong>
+          <ul>
+            <li>Android devices: <em>Settings → Google → All services (or Privacy) → Ads → &ldquo;Delete advertising ID&rdquo; or &ldquo;Opt out of Ads Personalization&rdquo;</em></li>
+            <li>Menu paths may vary depending on the device manufacturer and Android version.</li>
+            <li>You can also manage personalized ads in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings (adssettings.google.com)</a>.</li>
+            <li>Even if you opt out of personalized ads, the App may still show ads; in that case, non-personalized (general) ads will be served.</li>
+          </ul>
+        </li>
+        <li><strong>Delete app data</strong>: If you uninstall the App from your device, the game data and settings stored on the device are deleted together.</li>
+        <li><strong>Requests to access, correct, delete, or restrict processing</strong>: To access, correct, delete, or restrict the processing of your personal information, please contact us at the address in <a href="#contact">Section 8</a>. We will take action without delay in accordance with applicable law.</li>
+        <li><strong>Rights by region</strong>
+          <ul>
+            <li>European Union (EU) / European Economic Area (EEA) and other regions where the GDPR applies: You have the right to access, rectify, erase, restrict processing, object to processing, and data portability, as well as the right to lodge a complaint with a supervisory authority.</li>
+            <li>California, USA (CCPA/CPRA): You have the right to know what personal information is collected and used, to request deletion, and to opt out of the sale or sharing of personal information. The developer does not sell your personal information.</li>
+          </ul>
+        </li>
+      </ol>
+      <p>We aim to respond to inquiries within a reasonable period (generally within 7 business days).</p>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section class="card" id="children">
+    <h2><span class="num">05</span> 아동의 개인정보 보호 <span class="en-title">Children&rsquo;s Privacy</span></h2>
+
+    <div class="lang-block">
+      <span class="lang-label">한국어</span>
+      <p>본 앱은 아동을 주 대상으로 하지 않습니다. 여기서 아동이란 대한민국 법령상 만 14세 미만, 미국 COPPA상 만 13세 미만 등 거주 지역의 관련 법령에서 정한 연령 미만의 이용자를 말합니다.</p>
+      <p>개발자는 아동의 개인정보를 고의로 수집하지 않으며, 아동의 개인정보가 수집된 사실을 확인한 경우 지체 없이 해당 정보를 삭제하도록 조치합니다. 아동이 앱을 이용하는 경우 법정대리인의 지도 아래 이용할 것을 권장하며, 법정대리인은 <a href="#contact">문의처</a>를 통해 아동의 정보에 대한 확인·삭제를 요청할 수 있습니다.</p>
+    </div>
+
+    <div class="lang-block en" lang="en">
+      <span class="lang-label">English</span>
+      <p>The App is not primarily directed to children. &ldquo;Child&rdquo; means a person under the age set by applicable law in their region, such as under 14 under Korean law or under 13 under the U.S. COPPA.</p>
+      <p>We do not knowingly collect personal information from children. If we become aware that a child&rsquo;s personal information has been collected, we will take steps to delete it without delay. We recommend that children use the App under the guidance of a parent or legal guardian, and a parent or legal guardian may contact us at <a href="#contact">Section 8</a> to request access to or deletion of a child&rsquo;s information.</p>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section class="card" id="thirdparty">
+    <h2><span class="num">06</span> 제3자 서비스 및 정보의 국외 처리 <span class="en-title">Third-Party Services &amp; International Processing</span></h2>
+
+    <div class="lang-block">
+      <span class="lang-label">한국어</span>
+      <p>앱은 Google LLC가 제공하는 Google AdMob, Google Firebase, Google Play 결제를 이용합니다. 서비스 제공 과정에서 정보가 대한민국 밖(예: 미국)에 위치한 Google의 서버에서 저장·처리될 수 있습니다. 각 서비스의 정보 처리에 대한 자세한 내용은 다음 문서를 참고해 주세요.</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google의 파트너 사이트 데이터 처리 방식</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 개인정보 보호 및 보안</a></li>
+      </ul>
+      <p>개발자는 이용자의 개인정보를 제3자에게 판매하지 않습니다.</p>
+    </div>
+
+    <div class="lang-block en" lang="en">
+      <span class="lang-label">English</span>
+      <p>The App uses Google AdMob, Google Firebase, and Google Play Billing, all provided by Google LLC. In the course of providing these services, information may be stored and processed on Google servers located outside your country (e.g., in the United States). For details on how each service processes information, please refer to the following documents.</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from sites or apps that use its services</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a></li>
+      </ul>
+      <p>The developer does not sell your personal information to third parties.</p>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section class="card" id="changes">
+    <h2><span class="num">07</span> 개인정보처리방침의 변경 <span class="en-title">Changes to This Policy</span></h2>
+
+    <div class="lang-block">
+      <span class="lang-label">한국어</span>
+      <p>본 개인정보처리방침은 관련 법령, 서비스 내용 또는 앱 기능의 변경에 따라 개정될 수 있습니다. 개정 시 본 페이지에 변경 내용과 시행일을 게시하며, 중요한 변경이 있는 경우 앱 내 공지 등 적절한 방법으로 알립니다. 개정된 방침은 게시된 시행일부터 적용됩니다.</p>
+    </div>
+
+    <div class="lang-block en" lang="en">
+      <span class="lang-label">English</span>
+      <p>We may revise this Privacy Policy to reflect changes in applicable law, our services, or the App&rsquo;s features. When we revise it, we will post the changes and the effective date on this page, and we will notify you by appropriate means, such as an in-app notice, if the changes are significant. The revised policy takes effect on the effective date posted.</p>
+    </div>
+  </section>
+
+  <!-- 08 -->
+  <section class="card" id="contact">
+    <h2><span class="num">08</span> 문의처 <span class="en-title">Contact</span></h2>
+
+    <div class="lang-block">
+      <span class="lang-label">한국어</span>
+      <p>본 개인정보처리방침에 관한 문의, 이용자의 권리 행사 및 불만 사항은 아래로 연락해 주세요.</p>
+      <div class="contact-box">
+        <p><strong>개발자</strong>: Lynk Games (김병진)</p>
+        <p><strong>이메일</strong>: <a href="mailto:rubric.bjk@gmail.com">rubric.bjk@gmail.com</a></p>
+        <p><strong>앱</strong>: 유리 깨기 (Glass Break) · <code>com.glasslight.glassbreak</code></p>
+      </div>
+    </div>
+
+    <div class="lang-block en" lang="en">
+      <span class="lang-label">English</span>
+      <p>For questions about this Privacy Policy, to exercise your rights, or to raise a complaint, please contact us below.</p>
+      <div class="contact-box">
+        <p><strong>Developer</strong>: Lynk Games (Kim Byeongjin)</p>
+        <p><strong>Email</strong>: <a href="mailto:rubric.bjk@gmail.com">rubric.bjk@gmail.com</a></p>
+        <p><strong>App</strong>: Glass Break (유리 깨기) · <code>com.glasslight.glassbreak</code></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Lynk Games. All rights reserved.</div>
+    <div>
+      <a href="index.html">홈으로 · Home</a>
+      <a href="mailto:rubric.bjk@gmail.com">rubric.bjk@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lynk Games — 유리 깨기 (Glass Break)</title>
+<meta name="description" content="Lynk Games의 모바일 게임 유리 깨기 (Glass Break) 안내 및 개인정보처리방침">
+<style>
+  :root{
+    --bg:#f3f5fb;
+    --card:#ffffff;
+    --text:#1b2233;
+    --muted:#5c667c;
+    --line:#e2e7f1;
+    --accent:#2f54cc;
+    --accent-soft:#eef2ff;
+    --hero-1:#1d2a5e;
+    --hero-2:#3552b8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1220;
+      --card:#161c2e;
+      --text:#e7ebf5;
+      --muted:#9aa5bd;
+      --line:#293249;
+      --accent:#8ea8ff;
+      --accent-soft:#1e2947;
+      --hero-1:#0f1733;
+      --hero-2:#22377e;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;min-height:100vh;display:flex;flex-direction:column;
+    background:var(--bg);color:var(--text);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%;word-break:keep-all;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  header.hero{
+    background:linear-gradient(135deg,var(--hero-1),var(--hero-2));
+    color:#fff;padding:56px 0 60px;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  .brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.02em;font-size:.92rem;
+    background:rgba(255,255,255,.14);padding:5px 12px;border-radius:999px}
+  .brand i{width:8px;height:8px;border-radius:50%;background:#9fc0ff;display:inline-block}
+  header.hero h1{margin:18px 0 4px;font-size:clamp(2rem,6vw,2.8rem);line-height:1.2;font-weight:800;letter-spacing:-.01em}
+  header.hero .sub{margin:6px 0 0;font-size:1.05rem;opacity:.9}
+  main{flex:1;padding:30px 0 10px}
+  .grid{display:grid;gap:16px}
+  @media (min-width:680px){.grid.two{grid-template-columns:1fr 1fr}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 22px 20px;box-shadow:0 1px 2px rgba(20,30,70,.04);
+  }
+  .card h2{margin:0 0 6px;font-size:1.08rem;font-weight:800}
+  .card p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
+  .card p:last-child{margin-bottom:0}
+  .card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:.93rem}
+  .card dt{color:var(--muted)}
+  .card dd{margin:0}
+  code{background:var(--accent-soft);padding:1px 6px;border-radius:5px;font-size:.9em;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn{
+    display:inline-flex;align-items:center;gap:6px;
+    background:var(--accent);color:#fff;font-weight:700;font-size:.95rem;
+    padding:11px 18px;border-radius:10px;line-height:1.3;
+    transition:filter .15s ease;
+  }
+  .btn:hover{text-decoration:none;filter:brightness(1.08)}
+  .btn.ghost{background:var(--accent-soft);color:var(--accent)}
+  @media (prefers-color-scheme: dark){
+    .btn{color:#0e1220}
+  }
+  footer{padding:26px 0 34px;color:var(--muted);font-size:.88rem;text-align:center;line-height:1.9}
+  footer a{margin:0 6px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><i></i>Lynk Games</div>
+    <h1>유리 깨기</h1>
+    <p class="sub">Glass Break · Android Game</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid two">
+    <section class="card" aria-labelledby="app-title">
+      <h2 id="app-title">앱 정보 · App Info</h2>
+      <p>Lynk Games가 선보이는 안드로이드 게임 <strong>유리 깨기 (Glass Break)</strong>입니다.</p>
+      <dl>
+        <dt>앱 이름</dt><dd>유리 깨기 (Glass Break)</dd>
+        <dt>패키지</dt><dd><code>com.glasslight.glassbreak</code></dd>
+        <dt>개발자</dt><dd>Lynk Games (김병진)</dd>
+        <dt>플랫폼</dt><dd>Android (Google Play)</dd>
+      </dl>
+    </section>
+
+    <section class="card" aria-labelledby="policy-title">
+      <h2 id="policy-title">개인정보처리방침 · Privacy Policy</h2>
+      <p>유리 깨기 앱의 정보 수집·이용, 제3자 서비스(Google AdMob, Firebase, Google Play 결제), 이용자의 권리 및 아동의 개인정보 보호에 관한 내용을 한국어와 English로 확인할 수 있습니다.</p>
+      <div class="btn-row">
+        <a class="btn" href="privacy.html">개인정보처리방침 보기 →</a>
+        <a class="btn ghost" href="privacy.html#contact">문의하기</a>
+      </div>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:16px" aria-labelledby="contact-title">
+    <h2 id="contact-title">문의처 · Contact</h2>
+    <p>앱 및 개인정보처리방침에 관한 문의: <a href="mailto:rubric.bjk@gmail.com">rubric.bjk@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Lynk Games. All rights reserved.</div>
+    <div>
+      <a href="privacy.html">개인정보처리방침 · Privacy Policy</a>
+      <a href="mailto:rubric.bjk@gmail.com">rubric.bjk@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
